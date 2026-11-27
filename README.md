@@ -1,20 +1,42 @@
-# FM-1 固件安装器
+<div align="center">
 
-适用于 M-VAVE FM-1 的 Windows 便携固件管理器。支持 28 款固件的发布版本检查、图片预览、完整闪存备份及恢复。固件和预览图按需从公开来源下载。
+# FM‑1 Installer
 
-## 使用
+**A portable Windows firmware manager for the M‑VAVE FM‑1.**
 
-1. 从 [GitHub Releases](https://github.com/huangluzhi/fm1-installer/releases) 下载 Windows x64 ZIP，解压整个文件夹，打开 `FM1 Installer.exe`。
-2. 通过 USB 数据线连接一台 FM-1。选择固件并检查兼容性。点预览图可放大，首次加载需要联网。
-3. 点击 **安装最新版**。程序先校验固件、检查设备和闪存，再备份、刷写、验证并重启。刷写期间保持供电和 USB 连接。
+[![Download Windows x64](https://img.shields.io/badge/Download-Windows%20x64-2ea87d?style=for-the-badge&logo=github)](https://github.com/huangluzhi/fm1-installer/releases/latest)
+[![Tests](https://github.com/huangluzhi/fm1-installer/actions/workflows/test.yml/badge.svg)](https://github.com/huangluzhi/fm1-installer/actions/workflows/test.yml)
+[![License MIT](https://img.shields.io/badge/License-MIT-72e1b7)](LICENSE)
 
-通过 **备份与日志** 打开本地数据目录。恢复时选择同一台设备的完整备份，并保留相邻的 JSON 元数据。某些固件需按作者指引进入 USB 下载模式。新闪存兼容性未经确认时，安装按钮会禁用。通过界面可打开作者发布页。
+**English** · [简体中文](README.zh-CN.md)
 
-首版已验证 Windows EXE 启动、固件包和模拟安装流程。实机刷写与恢复仍待验证。
+</div>
 
-## 本地开发与打包
+[![FM‑1 Installer on Windows, showing the firmware list and preview panel](docs/images/installer.png)](docs/images/installer.png)
 
-使用 Windows x64 和 Python 3.11。
+See what an individual firmware preview looks like in [OP dream’s gallery](https://thefirmwarehub.com/firmware/opdream/).
+
+## What you can do
+
+| Feature | How it works |
+| --- | --- |
+| **Explore 28 firmware projects** | Check upstream releases, inspect source links, and click a firmware image to enlarge it. |
+| **Check your flash chip** | The installer checks device compatibility before writing. Firmware stays unavailable on newer flash chips when compatibility is unconfirmed. |
+| **Flash with a recovery path** | The installer verifies the package, saves a full flash backup, writes the firmware, verifies the result, and restarts the device. |
+
+## Quick start
+
+1. Download the Windows x64 ZIP from [Releases](https://github.com/huangluzhi/fm1-installer/releases/latest), extract the entire folder, and run `FM1 Installer.exe`.
+2. Connect one FM‑1 using a USB data cable. Pick a firmware and check its compatibility. Preview images load on demand and are cached locally.
+3. Click **安装最新版** (Install latest). Keep the device powered and connected until it restarts.
+
+To restore, open **恢复备份** (Restore backup), choose a full backup from the same device, and keep its matching JSON file alongside it. Some firmware may require entering USB download mode as described by its author.
+
+> **Verification:** Windows executable startup, firmware package checks, and simulated flashing have been verified. Flashing and recovery on physical hardware are still pending verification. The application interface is currently in Simplified Chinese.
+
+## Build from source
+
+On Windows x64 with Python 3.11:
 
 ```powershell
 py -3.11 -m venv .venv
@@ -23,10 +45,12 @@ py -3.11 -m venv .venv
 .\.venv\Scripts\python.exe build.py
 ```
 
-`build.py` 校验并提取固定版本的 M-Flasher，生成便携 ZIP 和 SHA-256，最后解压并启动成品 EXE 验收。成品在 `dist/`。开发时可把上游 Windows 版 `M-Flasher.exe` 放在 `backend/`，然后执行 `python app.py`。
+The build verifies the pinned M‑Flasher archive, packages the app, extracts and launches the resulting EXE for a smoke test, and writes the ZIP and SHA‑256 checksum to `dist/`. To run from source, put the upstream Windows `M-Flasher.exe` in `backend/` and run `python app.py`.
 
-- `app.py` 负责 UI、预览和安装状态。
-- `sources.py` 负责发布源、版本、缓存和包校验。
-- `device.py` 负责设备检测、备份和刷写。
+| File | Responsibility |
+| --- | --- |
+| [`app.py`](app.py) | UI, previews, and installation progress |
+| [`sources.py`](sources.py) | Release discovery, caching, and package verification |
+| [`device.py`](device.py) | Device detection, backups, and flashing |
 
-项目源码采用 [MIT](LICENSE)。固件、图片、目录元数据和打包组件各按其来源及许可使用。参见 [第三方说明](THIRD_PARTY.md)。
+[Contributing](CONTRIBUTING.md) · [Changelog](CHANGELOG.md) · [Third-party notices](THIRD_PARTY.md) · [MIT license](LICENSE)
