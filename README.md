@@ -12,7 +12,7 @@
 
 </div>
 
-[![FM‑1 Installer on Windows, showing the firmware list and preview panel](docs/images/installer.png)](docs/images/installer.png)
+[![FM‑1 Installer on Windows with release checks complete and the OP dream 1.2.3 preview visible](docs/images/installer.png)](docs/images/installer.png)
 
 See what an individual firmware preview looks like in [OP dream’s gallery](https://thefirmwarehub.com/firmware/opdream/).
 

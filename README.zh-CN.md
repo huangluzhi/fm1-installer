@@ -12,7 +12,7 @@
 
 </div>
 
-[![Windows 实屏，左侧为固件列表，右侧为预览与安装面板](docs/images/installer.png)](docs/images/installer.png)
+[![Windows 实屏，版本检查已完成，右侧显示 OP dream 1.2.3 的固件预览](docs/images/installer.png)](docs/images/installer.png)
 
 想看单个固件的预览图，可以打开 [OP dream 的固件页面](https://thefirmwarehub.com/firmware/opdream/)。
 
