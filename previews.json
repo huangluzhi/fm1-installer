@@ -1,0 +1,114 @@
+{
+  "stock": {
+    "url": "https://fm1-editor.com/assets/fm1-black-CYT5p2Be.webp",
+    "label": "图片来源  FM1 Editor"
+  },
+  "v15": {
+    "url": "https://fm1-editor.com/assets/fm1-black-CYT5p2Be.webp",
+    "label": "图片来源  FM1 Editor"
+  },
+  "open": {
+    "url": "https://fm1-editor.com/assets/firmware-official-open-Bv_4P2H4.webp",
+    "label": "图片来源  FM1 Editor"
+  },
+  "sloop": {
+    "url": "https://fm1-editor.com/assets/firmware-sloop-BW1MIVma.webp",
+    "label": "图片来源  FM1 Editor"
+  },
+  "felucca": {
+    "url": "https://fm1-editor.com/assets/firmware-felucca-fantnw5S.webp",
+    "label": "图片来源  FM1 Editor"
+  },
+  "jiant": {
+    "url": "https://fm1-editor.com/assets/firmware-jiant-BRLv5mSA.webp",
+    "label": "图片来源  FM1 Editor"
+  },
+  "x0x": {
+    "url": "https://fm1-editor.com/assets/firmware-x0x-BVVS24tI.webp",
+    "label": "图片来源  FM1 Editor"
+  },
+  "melodee": {
+    "url": "https://fm1-editor.com/assets/firmware-melodee-2fJOxkra.webp",
+    "label": "图片来源  FM1 Editor"
+  },
+  "skiff": {
+    "url": "https://fm1-editor.com/assets/firmware-skiff-0ulijNNy.webp",
+    "label": "图片来源  FM1 Editor"
+  },
+  "amb": {
+    "url": "https://fm1-editor.com/assets/firmware-amb-1-P6nM5BON.webp",
+    "label": "图片来源  FM1 Editor"
+  },
+  "choralroot": {
+    "url": "https://fm1-editor.com/assets/firmware-choralroot-BS1Nw7AH.webp",
+    "label": "图片来源  FM1 Editor"
+  },
+  "ghoulbox": {
+    "url": "https://fm1-editor.com/assets/firmware-ghoulbox-fEg5g42-.webp",
+    "label": "图片来源  FM1 Editor"
+  },
+  "fomni": {
+    "url": "https://fm1-editor.com/assets/firmware-fomni-Cjb_WXSU.webp",
+    "label": "图片来源  FM1 Editor"
+  },
+  "obervave": {
+    "url": "https://fm1-editor.com/assets/firmware-obervave-DiGSP0GR.webp",
+    "label": "图片来源  FM1 Editor"
+  },
+  "shrub": {
+    "url": "https://fm1-editor.com/assets/firmware-shrub-DsRlE_6z.webp",
+    "label": "图片来源  FM1 Editor"
+  },
+  "baud": {
+    "url": "https://fm1-editor.com/assets/firmware-fm1-va-7qvdFsXd.webp",
+    "label": "图片来源  FM1 Editor"
+  },
+  "sloopdx": {
+    "url": "https://fm1-editor.com/assets/firmware-sloopdx-BI5OcUeN.webp",
+    "label": "图片来源  FM1 Editor"
+  },
+  "zp12": {
+    "url": "https://fm1-editor.com/assets/firmware-zp12-CYR_c3DP.webp",
+    "label": "图片来源  FM1 Editor"
+  },
+  "hyp1": {
+    "url": "https://fm1-editor.com/assets/firmware-hyp-1-BuvLRDzH.webp",
+    "label": "图片来源  FM1 Editor"
+  },
+  "opdream": {
+    "url": "https://thefirmwarehub.com/fw/cards/opdream-0389336a.w640.webp",
+    "label": "图片来源  The Firmware Hub"
+  },
+  "orbit": {
+    "url": "https://fm1-editor.com/assets/firmware-orbit-CsUlJf6w.webp",
+    "label": "图片来源  FM1 Editor"
+  },
+  "loom": {
+    "url": "https://charlesvestal.github.io/fm1-loom/img/screen-arrange.png",
+    "label": "图片来源  固件作者"
+  },
+  "clipper": {
+    "url": "https://raw.githubusercontent.com/isod89/clipper-fm1/main/assets/screens/live-tracks.png",
+    "label": "图片来源  固件作者"
+  },
+  "hortator": {
+    "url": "https://raw.githubusercontent.com/DeadActive/hortator/main/docs/panel.jpg",
+    "label": "图片来源  固件作者"
+  },
+  "fm1dock": {
+    "url": "https://joakimeriksson.github.io/fm1-dock/media/screen_cs1.png",
+    "label": "图片来源  固件作者"
+  },
+  "april": {
+    "url": "https://raw.githubusercontent.com/beashoko/april-os/main/assets/readme/hero.webp",
+    "label": "图片来源  固件作者"
+  },
+  "dub": {
+    "url": "https://sbegueria.github.io/fm1-dub/img/screen-main.png",
+    "label": "图片来源  固件作者"
+  },
+  "viscera": {
+    "url": "https://raw.githubusercontent.com/De-Pattern/viscera/main/docs/card.png",
+    "label": "图片来源  固件作者"
+  }
+}

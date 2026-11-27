@@ -1,0 +1,10 @@
+.venv/
+.build/
+dist/
+backend/
+__pycache__/
+*.py[cod]
+*.fwsc
+*.bin
+*.log
+*.zip
