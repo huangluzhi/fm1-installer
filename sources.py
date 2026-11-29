@@ -57,6 +57,7 @@ ENTRIES = (
     Entry("ghoulbox", "GHOULBOX", "jasonpersinger/ghoulbox-fm1-dungeon-synth", "ghoulbox", r"ghoulbox[-_].*"),
     Entry("clipper", "Clipper", "isod89/clipper-fm1", "clipper", r"clipper-[0-9].*"),
     Entry("fomni", "FoMni-1", "charlesvestal/fm1-fomni", "fomni", r"(?:fomni|omni)-[0-9].*"),
+    Entry("fmlab", "FM Lab", "jsmith13/fm_lab", "", r"fmlab-\d+\.\d+\.\d+(?:-[a-z0-9.-]+)?"),
     Entry("obervave", "OberVave", "zvenson/obervave", "obervave", r"obervave-[0-9].*"),
     Entry("hortator", "Hortator", "deadactive/hortator", "hortator", r"hortator(?!.+(?:ble|bluetooth)).*"),
     Entry("shrub", "SHRUB", page="https://shrub.audio/editor/install"),

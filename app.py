@@ -179,7 +179,7 @@ class Installer:
             return
         self.refreshing = True
         self.refresh_button.configure(state="disabled")
-        self.status.set("正在自动检查 28 项发布源…")
+        self.status.set(f"正在自动检查 {len(ENTRIES)} 项发布源…")
         snapshot = dict(self.release_data)
 
         def refresh_all():
@@ -202,7 +202,7 @@ class Installer:
         self.update_controls()
         updates = {r.key for r in self.release_data.values() if r.checked and not r.error}
         if not self.working:
-            self.status.set(error or f"已确认 {len(updates)}/28 项发布源。不可用的来源可从详情打开。")
+            self.status.set(error or f"已确认 {len(updates)}/{len(ENTRIES)} 项发布源。不可用的来源可从详情打开。")
 
     def entries(self):
         for entry in ENTRIES:

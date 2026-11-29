@@ -110,5 +110,9 @@
   "viscera": {
     "url": "https://raw.githubusercontent.com/De-Pattern/viscera/main/docs/card.png",
     "label": "图片来源  固件作者"
+  },
+  "fmlab": {
+    "url": "https://raw.githubusercontent.com/jsmith13/fm_lab/v1.4.0/docs/screen.png",
+    "label": "图片来源  FM Lab 作者"
   }
 }

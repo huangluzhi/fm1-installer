@@ -17,8 +17,8 @@ def fake_package(product):
 
 class SourceTests(TestCase):
     def test_catalog_omits_groove_os(self):
-        self.assertEqual(len(ENTRIES), 28)
-        self.assertEqual(len(BY_KEY), 28)
+        self.assertEqual(len(ENTRIES), 29)
+        self.assertEqual(len(BY_KEY), len(ENTRIES))
         self.assertNotIn("groove", BY_KEY)
 
     def test_hash_and_model_match_required(self):

@@ -20,7 +20,7 @@ See what an individual firmware preview looks like in [OP dream’s gallery](htt
 
 | Feature | How it works |
 | --- | --- |
-| **Explore 28 firmware projects** | Check upstream releases, inspect source links, and click a firmware image to enlarge it. |
+| **Explore 29 firmware entries** | Check upstream releases, inspect source links, and click a firmware image to enlarge it. Includes [FM Lab](https://github.com/jsmith13/fm_lab). |
 | **Check your flash chip** | The installer checks device compatibility before writing. Firmware stays unavailable on newer flash chips when compatibility is unconfirmed. |
 | **Flash with a recovery path** | The installer verifies the package, saves a full flash backup, writes the firmware, verifies the result, and restarts the device. |
 
